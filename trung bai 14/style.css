@@ -1,0 +1,166 @@
+:root {
+    --main-color: #F47B2C;
+    --secondary-color: #D3D6D8;
+}
+
+body{
+    font-family: 'Poppins',sans-serif;
+    background-color: var(--secondary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+#form-content{
+    width: 90%;
+    max-width: 400px;
+    background-color:#FFFF ;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow:0 4px 10px;
+    margin-top: 50px;
+}
+
+#form-content > a {
+    display: inline-block;
+    margin:  0 10px 35px;
+}
+
+/* 1.Hiệu ứng chuyển đổi trang "sign in & up",...nhìn là Gay*/
+#form-content h2{
+    text-transform: uppercase;
+    padding: 5px 0 0;
+    font-weight: 600;
+    color: #D0D0D0; 
+    transition: color 0.3s ease-in-out; 
+    border-bottom: 2px solid transparent; 
+    display: inline-block;
+    position: relative; 
+    /*Che gạch chân*/
+    overflow: hidden;
+    /**/ 
+    padding-bottom: 2px; 
+}
+
+#form-content h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--main-color); 
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-out; 
+}
+/*hiện màu chữ*/
+#form-content h2.active{
+    color: #191919;
+    border-bottom: 2px solid transparent;
+}
+/*gạch chân không ẩn*/
+#form-content h2.active::after {
+    transform: translateX(0); 
+}
+/*đổi màu chữ*/
+#form-content h2:hover{
+    color: #191919;
+}
+/* gạch chân kéo ra*/
+#form-content h2:hover::after {
+    transform: translateX(0);
+}
+/**/
+
+/* 2.Chỉnh sửa bố cục, kích thước, màu, hiệu ứng "khung điền thông tin",...*/
+#form-content input[type="text"],
+#form-content input[type="password"] {
+    background-color: #f6f6f6;
+    border: none;
+    color: #0d0d0d;
+    padding: 15px 32px;
+    text-align: center;
+    font-size: 16px;
+    margin: 5px;
+    width: 88%; 
+    border-bottom: 2px solid transparent; 
+    transition: all 0.5s ease-in-out;
+    border-radius: 5px 5px 5px 5px;
+}
+/*gạch chân khung thông tin*/
+#form-content input[type="text"]:focus,
+#form-content input[type="password"]:focus {
+    background-color: #fff;
+    outline: none; 
+    border-bottom: 2px solid var(--main-color); 
+}
+/**/
+
+/* 3."REGISTER & LOGIN"*/
+#form-content input[type="submit"] {
+    background-color: var(--main-color);
+    border: none;
+    color: white;
+    padding: 15px 80px;
+    text-transform: uppercase;
+    font-size: 15px;
+    margin: 5px 20px 40px 20px;
+    width: 88%;
+    transition: all 0.3s ease-in-out;
+    border-radius: 5px;
+    box-shadow: 0 10px 30px 0 rgba(244, 123, 44, 0.4);
+}
+
+#form-content input[type="submit"]:hover {
+    background-color: #FF8F44;
+}
+/**/
+
+/* 4.Hiệu ứng viền chân, chữ,... "forgot password"*/
+#form-content #form-footer a {
+    color: var(--main-color);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    position: relative;
+    /*che gạch chân*/
+    overflow: hidden;
+    /**/
+    display: inline-block;
+    padding-bottom: 2px; 
+}
+
+#form-content #form-footer a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: var(--main-color);
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-out;
+}
+/*Gạch chân*/
+#form-content #form-footer a:hover::after {
+    transform: translateX(0);
+}
+/*Đổi màu chữ*/
+#form-content #form-footer a:hover {
+    color: #191919;
+}
+/**/
+
+#avatar{
+    width: 100px;
+    height: 100px;
+    margin-bottom: 25px;
+}
+
+
+
